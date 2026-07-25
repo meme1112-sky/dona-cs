@@ -8,6 +8,8 @@ Partners section background:
 from PIL import Image
 import math
 
+import utils.transport
+import utils.session
 W, H = 1920, 1600
 
 # Exact design gradient stops
